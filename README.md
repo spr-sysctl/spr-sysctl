@@ -1,9 +1,19 @@
 ### Hi, I'm spr
 
-I run a small homelab built entirely from code: KVM/libvirt, Terraform, Ansible, Salt, OPNsense, Vault. It gets torn down and rebuilt often, which is a good way to find bugs.
+I run a homelab that is more production than some productions. KVM, Terraform, Ansible, Salt, OPNsense, Vault: all built from code, and torn down and rebuilt so often the VMs have stopped getting attached.
 
-**Now:** giving back to the open-source tools I depend on, starting with [terraform-provider-libvirt](https://github.com/dmacvicar/terraform-provider-libvirt): reproducing reported issues, testing open pull requests, and small fixes when they help.
+Side effect: I find bugs. Mostly mine. Occasionally upstream.
 
-**How I work:** AI agents help me reproduce bugs and test fixes on throwaway VMs. I check the evidence and write or approve every comment myself.
+**Now:** paying my debts to the open-source tools that keep the lab alive, starting with [terraform-provider-libvirt](https://github.com/dmacvicar/terraform-provider-libvirt). It created every VM I own, so it's only fair. Reproductions, testing open pull requests, small fixes when they actually help.
 
-**Writing:** [systemctl.cloud](https://systemctl.cloud): history, tech, and whatever I've been reading lately.
+**How I work:** a small team of AI agents reproduces bugs on throwaway VMs at hours no human should be awake. They collect the evidence; I read it, and I write or approve every comment myself. They do not get the keyboard. They have asked.
+
+**Not a bot:** I promise. A bot would have better uptime.
+
+**Writing:** [systemctl.cloud](https://systemctl.cloud): history, tech, and whatever rabbit hole I fell into this week.
+
+```
+$ systemctl status spr
+● spr.service - Human, allegedly
+     Active: active (running), mostly on coffee
+```
